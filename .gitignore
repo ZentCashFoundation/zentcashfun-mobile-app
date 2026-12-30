@@ -1,0 +1,69 @@
+# Node.js
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+*.log
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Build
+dist/
+build/
+coverage/
+
+# Android Studio
+android/.gradle/
+android/.idea/
+android/build/
+android/app/build/
+android/local.properties
+android/captures/
+android/*.iml
+android/app/*.iml
+android/.cxx/
+android/app/.cxx/
+
+# Android signing
+*.jks
+*.keystore
+key.properties
+
+# iOS / Xcode
+ios/App/Pods/
+ios/App/build/
+ios/DerivedData/
+ios/**/*.xcuserstate
+ios/**/xcuserdata/
+ios/**/*.xcworkspace/xcuserdata/
+
+# Apple certificates
+*.p12
+*.mobileprovision
+
+# Capacitor generated files
+android/app/src/main/assets/public/
+ios/App/App/public/
+
+# Visual Studio Code
+.vscode/
+.history/
+
+# Windows
+Thumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# Linux / macOS
+.DS_Store
+.Trashes
+
+# Temporary files
+*.tmp
+*.temp
+*.bak
+*.swp
+*~
